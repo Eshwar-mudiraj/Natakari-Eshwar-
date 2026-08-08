@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Code terminal / Rocket icon in center (safe area) -->
+    <path
+        android:fillColor="#D0BCFF"
+        android:pathData="M54,24 C44,34 42,48 42,58 L36,66 L42,66 L44,78 L54,70 L64,78 L66,66 L72,66 L66,58 C66,48 64,34 54,24 Z M54,42 C57.3,42 60,44.7 60,48 C60,51.3 57.3,54 54,54 C50.7,54 48,51.3 48,48 C48,44.7 50.7,42 54,42 Z" />
+    <path
+        android:fillColor="#A078FF"
+        android:pathData="M48,80 L54,88 L60,80 Z" />
+</vector>

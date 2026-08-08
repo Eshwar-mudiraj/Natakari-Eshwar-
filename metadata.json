@@ -1,0 +1,6 @@
+{
+  "name": "ABTalks 60",
+  "description": "60-day mission-based student coding and productivity platform",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
